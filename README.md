@@ -58,7 +58,7 @@ A potentiometer simulates voltage variations between 0–300 V. The Arduino proc
 
 ## Source Code
 
-[Arduino Source Code](project.ino)
+[Arduino Source Code](https://github.com/riddhiman-nitr/Arduino-Under-Over-Voltage-Protection-System/blob/main/project.ino)
 
 ## Author
 
